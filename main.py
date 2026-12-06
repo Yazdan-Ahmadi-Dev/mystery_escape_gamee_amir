@@ -27,7 +27,11 @@ def play_room():
                 print()
                 print("You use the key.")
                 print("The door opens!")
+ feature/ending-b
                 print("Congratulations! You escaped!")
+
+                print("You escaped successfully")
+ main
                 return
             else:
                 print()
